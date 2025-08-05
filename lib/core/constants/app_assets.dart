@@ -1,0 +1,3 @@
+class AppAssets {
+  String applogo = "";
+}
